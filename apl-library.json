@@ -1,0 +1,20 @@
+{
+  "name": "tabula_py",
+  "package": "tabula-py",
+  "version": "1.0.0",
+  "title": "مكتبة tabula_py — مكتبة tabula للغة APL للغة APL",
+  "description": "مكتبة tabula للغة APL. كلمات عربية للغة APL تلف حزمة tabula.",
+  "entry": "tabula_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tabula-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tabula_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tabula_py"
+}
